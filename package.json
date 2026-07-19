@@ -1,0 +1,24 @@
+{
+  "name": "azure-knight",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "苍蓝骑士 · 古树之心 —— 以手绘草稿为蓝本的 Three.js + TypeScript 奇幻森林骑乘游戏",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "qa": "npm run typecheck && node scripts/qa-check.mjs",
+    "qa:runtime": "node scripts/runtime-smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.166.1"
+  },
+  "devDependencies": {
+    "@types/three": "^0.166.0",
+    "puppeteer-core": "^24.43.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.8"
+  }
+}

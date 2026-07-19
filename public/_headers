@@ -1,0 +1,8 @@
+# Cloudflare Pages 缓存策略
+# Vite 产物文件名带内容哈希，可安全永久缓存
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML 入口不缓存，保证发版即时生效
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate

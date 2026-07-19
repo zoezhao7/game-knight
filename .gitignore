@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+postfx-check.png
+postfx-baseline.png
+.DS_Store
+Thumbs.db
+aitestkimigamewebbridge-snap01.json
