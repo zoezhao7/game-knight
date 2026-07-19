@@ -51,7 +51,7 @@ npm run qa:runtime # 运行时冒烟测试（真实 Chromium，含截图与性�
 
 纯静态站点，无服务端依赖，`npm run build` 产物 `dist/` 直接托管。
 
-**英文名称**：Azure Knight · Heart of the Ancient Tree（仓库名建议 `azure-knight`）
+**英文名称**：Azure Knight · Heart of the Ancient Tree（仓库 `game-knight`）
 
 **上传 GitHub**：
 
@@ -59,17 +59,17 @@ npm run qa:runtime # 运行时冒烟测试（真实 Chromium，含截图与性�
 git init
 git add .
 git commit -m "Azure Knight: Heart of the Ancient Tree"
-git remote add origin https://github.com/<你的用户名>/azure-knight.git
+git remote add origin git@github.com:zoezhao7/game-knight.git
 git push -u origin main
 ```
 
 **Cloudflare Pages**：
 
-1. Dashboard → Workers & Pages → Create → Pages → **Connect to Git**，选择 `azure-knight` 仓库
+1. Dashboard → Workers & Pages → Create → Pages → **Connect to Git**，选择 `zoezhao7/game-knight` 仓库
 2. 构建配置：Framework preset 选 **Vite**（或手动填写）
    - Build command：`npm run build`
    - Build output directory：`dist`
-3. Deploy 后访问 `https://azure-knight.pages.dev`
+3. Deploy 后访问 Pages 分配的 `*.pages.dev` 域名
 
 说明：`vite.config.ts` 已配置 `base: './'`（子路径部署兼容）；`public/_headers`
 会被拷入产物，哈希资源永久缓存、HTML 不缓存，发版即时生效。此后每次
